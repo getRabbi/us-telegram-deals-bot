@@ -1,22 +1,6 @@
 {
   "posted": [
     {
-      "key": "amazonus|b0h7z164pj|$139.95",
-      "ts": 1795310844797
-    },
-    {
-      "key": "amazonus|b0f9sx3jb9|$174.99",
-      "ts": 1795310851032
-    },
-    {
-      "key": "amazonus|b09b8v1lz3|$39.99",
-      "ts": 1795310856687
-    },
-    {
-      "key": "amazonus|b0f2tqbg6t|$39.99",
-      "ts": 1795310862355
-    },
-    {
       "key": "amazonus|b0dzf2zm19|$56.99",
       "ts": 1795336005808
     },
@@ -351,6 +335,22 @@
     {
       "key": "amazonus|b0fxn2jwst|$49.99",
       "ts": 1795886488332
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20431131-3-pack-4-oz-cetaphil-gentle-hydrating-face-wash-9-77-3-26-each-w-s-s-free-shipping-w-prime-or-on-35|$3.26",
+      "ts": 1795918183295
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20431092-5-oz-good-molecules-acne-foaming-cleanser-w-2-salicylic-acid-7-68-w-s-s-free-shipping-w-prime-or-on-35|$7.68",
+      "ts": 1795918188260
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20431104-waterpik-cordless-plus-5000-rechargeable-water-flosser-2-pack-79-99-free-shipping-costco-com|$20",
+      "ts": 1795918193448
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20431140-bandmax-men-s-stainless-steel-cuban-link-necklace-various-colors-9-99|$9.99",
+      "ts": 1795918198637
     }
   ]
 }
