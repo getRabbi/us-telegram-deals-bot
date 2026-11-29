@@ -1,22 +1,6 @@
 {
   "posted": [
     {
-      "key": "amazonus|b09jz5bg26|$79.99",
-      "ts": 1795366112563
-    },
-    {
-      "key": "amazonus|b0fh5vj8d2|$329.99",
-      "ts": 1795366118928
-    },
-    {
-      "key": "amazonus|b0b5hqz4qb|$59.99",
-      "ts": 1795366125129
-    },
-    {
-      "key": "amazonus|b0c8ph9z2h|$359.95",
-      "ts": 1795366130800
-    },
-    {
       "key": "amazonus|b0hfz3mhgg|$286.00",
       "ts": 1795398685598
     },
@@ -351,6 +335,22 @@
     {
       "key": "amazonus|b09b8v1lz3|$39.99",
       "ts": 1795943127163
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20435055-900-costco-free-pu-or-15-shipping-asus-vivobook-16-oled-laptop-intel-core-9-series-2-processor-2k-1920-x-1200-24gb-ram-1tb-ssd-windows-11-home|$15",
+      "ts": 1795972552162
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20435109-sns-19-92-or-17-82-6-pack-5-3-oz-walkers-shortbread-fingers-at-amazon-3-32-each|$3.32",
+      "ts": 1795972557214
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20435106-sns-6-64-or-6-29-12-oz-cerave-hydrating-anti-dandruff-shampoo-at-amazon|$6.29",
+      "ts": 1795972562299
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20435082-9-79-or-9-30-2-pack-200-count-in-the-raw-stevia-sweetener-packets-at-amazon|$9.30",
+      "ts": 1795972567333
     }
   ]
 }
