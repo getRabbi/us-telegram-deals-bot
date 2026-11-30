@@ -1,22 +1,6 @@
 {
   "posted": [
     {
-      "key": "amazonus|b0hfz3mhgg|$286.00",
-      "ts": 1795398685598
-    },
-    {
-      "key": "amazonus|b002pf3p5u|$399.00",
-      "ts": 1795398692360
-    },
-    {
-      "key": "amazonus|b0h98dngl8|$59.99",
-      "ts": 1795398698509
-    },
-    {
-      "key": "amazonus|b0ggrsmxkn|$379.99",
-      "ts": 1795398704327
-    },
-    {
       "key": "amazonus|b0h7ffbh8v|$100.00",
       "ts": 1795425825357
     },
@@ -351,6 +335,22 @@
     {
       "key": "slickdeals|https://slickdeals.net/f/20435082-9-79-or-9-30-2-pack-200-count-in-the-raw-stevia-sweetener-packets-at-amazon|$9.30",
       "ts": 1795972567333
+    },
+    {
+      "key": "amazonus|b0fhj7tkzm|$38.99",
+      "ts": 1796007035016
+    },
+    {
+      "key": "amazonus|b0fwds4w4v|$98.99",
+      "ts": 1796007041431
+    },
+    {
+      "key": "amazonus|b0cylmrswl|$44.00",
+      "ts": 1796007047283
+    },
+    {
+      "key": "amazonus|b0g6p21b1v|$39.00",
+      "ts": 1796007053595
     }
   ]
 }
