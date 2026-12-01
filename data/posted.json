@@ -1,22 +1,6 @@
 {
   "posted": [
     {
-      "key": "slickdeals|https://slickdeals.net/f/20383593-4-29-sunset-overdrive-fanatical|$4.29",
-      "ts": 1795497896944
-    },
-    {
-      "key": "slickdeals|https://slickdeals.net/f/20383659-8-pack-2-2-oz-ben-s-original-jasmine-rice-single-serve-cups-7-69-w-s-s-free-shipping-w-prime-or-on-35|$8.09",
-      "ts": 1795497902041
-    },
-    {
-      "key": "slickdeals|https://slickdeals.net/f/20383602-swissgear-1900-scansmart-31l-17-laptop-backpack-navy-ballistic-for-39-reg-99-free-shipping|$39",
-      "ts": 1795497907142
-    },
-    {
-      "key": "slickdeals|https://slickdeals.net/f/20383599-1-49-hacknet-steam-deluxe-2-24|$1.49",
-      "ts": 1795497912291
-    },
-    {
       "key": "amazonus|b00v49k740|$62.12",
       "ts": 1795519304480
     },
@@ -347,6 +331,22 @@
     {
       "key": "amazonus|b08tt4yhg1|$169.99",
       "ts": 1796075367247
+    },
+    {
+      "key": "amazonus|b0c1qqyp53|$44.95",
+      "ts": 1796119347279
+    },
+    {
+      "key": "amazonus|b0c1qdr7hp|$44.95",
+      "ts": 1796119353232
+    },
+    {
+      "key": "amazonus|b0dbhtl3cn|$649.99",
+      "ts": 1796119359119
+    },
+    {
+      "key": "amazonus|b00ij0alys|$129.00",
+      "ts": 1796119365651
     }
   ]
 }
