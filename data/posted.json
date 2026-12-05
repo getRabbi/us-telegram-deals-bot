@@ -1,22 +1,6 @@
 {
   "posted": [
     {
-      "key": "amazonus|b0bwzqzkg5|$148.80",
-      "ts": 1795804514097
-    },
-    {
-      "key": "amazonus|b0h3qw8df2|$39.99",
-      "ts": 1795804520341
-    },
-    {
-      "key": "amazonus|b0hgmyqh27|$49.99",
-      "ts": 1795804526427
-    },
-    {
-      "key": "amazonus|b01kp195py|$137.99",
-      "ts": 1795804532431
-    },
-    {
       "key": "slickdeals|https://slickdeals.net/f/20424093-suavecito-pomade-buy-2-get-1-free-free-shipping-over-50-14-99|$14.99",
       "ts": 1795836261308
     },
@@ -343,6 +327,26 @@
     {
       "key": "slickdeals|https://slickdeals.net/f/20475696-under-armour-men-s-armour-fleece-twist-hoodie-black-white-16-38-free-shipping|$16.38",
       "ts": 1796405588353
+    },
+    {
+      "key": "amazonus|b081415gcs|$79.96",
+      "ts": 1796439619029
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20478555-19-7-l-kaytee-small-animal-pine-bedding-2-79-w-coupon|$2.79",
+      "ts": 1796439624021
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20478588-ello-10-piece-glass-meal-prep-container-set-19-99-free-shipping-costco-com|$10",
+      "ts": 1796439629018
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20478693-6-pack-1-5-oz-mccormick-ground-cumin-4-37-0-73-each-w-s-s-free-shipping-w-prime-or-on-35|$4.37",
+      "ts": 1796439634026
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20478549-kanu-surf-men-s-mercury-rash-guard-various-sizes-4-92|$4.92",
+      "ts": 1796439639016
     }
   ]
 }
