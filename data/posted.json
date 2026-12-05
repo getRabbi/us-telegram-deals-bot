@@ -1,22 +1,6 @@
 {
   "posted": [
     {
-      "key": "amazonus|b0grghyndz|$697.99",
-      "ts": 1795886470689
-    },
-    {
-      "key": "amazonus|b0fwfj5q2z|$98.99",
-      "ts": 1795886476894
-    },
-    {
-      "key": "amazonus|b0g8jch5md|$99.97",
-      "ts": 1795886482651
-    },
-    {
-      "key": "amazonus|b0fxn2jwst|$49.99",
-      "ts": 1795886488332
-    },
-    {
       "key": "slickdeals|https://slickdeals.net/f/20431131-3-pack-4-oz-cetaphil-gentle-hydrating-face-wash-9-77-3-26-each-w-s-s-free-shipping-w-prime-or-on-35|$3.26",
       "ts": 1795918183295
     },
@@ -335,6 +319,22 @@
     {
       "key": "slickdeals|https://slickdeals.net/f/20479932-lg-27-fhd-100hz-1500r-amd-freesync-curved-monitor-109-99-free-shipping-costco-com|$20",
       "ts": 1796462777179
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20481912-dc-comics-superman-6-mr-terrific-action-figure-2-12-free-shipping-w-prime-or-on-35|$2.12",
+      "ts": 1796492161392
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20481906-31-s-s-blue-buffalo-life-protection-formula-chicken-senior-7-dry-dog-food-40-lb-amazon-30-7|$6.57",
+      "ts": 1796492166473
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20481873-33-97-get-4-walmart-cash-mobil1-adv-clean-full-syth-5-quart-motor-oils-at-link|$4",
+      "ts": 1796492171665
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20481876-pack-of-10-oskos-15a-grounded-power-tap-3-way-t-splitter-15|$3",
+      "ts": 1796492176738
     }
   ]
 }
