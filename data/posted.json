@@ -1,38 +1,6 @@
 {
   "posted": [
     {
-      "key": "amazonus|b0dwtd2d4m|$129.95",
-      "ts": 1796033459777
-    },
-    {
-      "key": "amazonus|b0dpplwygx|$299.00",
-      "ts": 1796033465804
-    },
-    {
-      "key": "amazonus|b0dx1wpb9j|$399.99",
-      "ts": 1796033471938
-    },
-    {
-      "key": "amazonus|b0gy4tq2p8|$649.97",
-      "ts": 1796033478014
-    },
-    {
-      "key": "amazonus|b0fwf67wqb|$88.99",
-      "ts": 1796075348546
-    },
-    {
-      "key": "amazonus|b0dqwc47jn|$127.49",
-      "ts": 1796075355030
-    },
-    {
-      "key": "amazonus|b0gxf7zqpy|$449.99",
-      "ts": 1796075361409
-    },
-    {
-      "key": "amazonus|b08tt4yhg1|$169.99",
-      "ts": 1796075367247
-    },
-    {
       "key": "amazonus|b0c1qqyp53|$44.95",
       "ts": 1796119347279
     },
@@ -363,6 +331,22 @@
     {
       "key": "slickdeals|https://slickdeals.net/f/20490570-25-cinnabon-auntie-anne-s-gift-card-50-moe-s-schlotzky-s-mix-it-up-mcalister-s-40-best-buy-20|$20",
       "ts": 1796638069653
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20494107-6-5-oz-betty-crocker-pizza-crust-mix-1-21-w-s-s|$1.21",
+      "ts": 1796681717982
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20494119-sovol-6-pcs-3d-printer-1kg-filament-storage-dry-boxes-with-hygrometers-37-4|$6",
+      "ts": 1796681723024
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20494149-costway-10-tier-bookshelf-with-drawer-free-standing-storage-bookcase-40-free-shipping|$10",
+      "ts": 1796681728218
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20494059-8-40-wm-reebok-boy-s-2-pack-legacy-performance-core-short-sizes-4-18|$8.40",
+      "ts": 1796681733226
     }
   ]
 }
