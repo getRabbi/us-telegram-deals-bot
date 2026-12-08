@@ -1,22 +1,6 @@
 {
   "posted": [
     {
-      "key": "amazonus|b0c1qqyp53|$44.95",
-      "ts": 1796119347279
-    },
-    {
-      "key": "amazonus|b0c1qdr7hp|$44.95",
-      "ts": 1796119353232
-    },
-    {
-      "key": "amazonus|b0dbhtl3cn|$649.99",
-      "ts": 1796119359119
-    },
-    {
-      "key": "amazonus|b00ij0alys|$129.00",
-      "ts": 1796119365651
-    },
-    {
       "key": "amazonus|b0h1gnct7q|$999.00",
       "ts": 1796146825670
     },
@@ -347,6 +331,22 @@
     {
       "key": "slickdeals|https://slickdeals.net/f/20494059-8-40-wm-reebok-boy-s-2-pack-legacy-performance-core-short-sizes-4-18|$8.40",
       "ts": 1796681733226
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20496957-3-pack-3-52-oz-goya-ham-flavored-concentrate-5-69-w-s-s|$5.69",
+      "ts": 1796731458455
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20496954-funko-pop-animation-frieren-beyond-journey-s-end-wirbel-vinyl-figure-90651-5-96-free-shipping-w-prime-or-on-35|$5.96",
+      "ts": 1796731463603
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20497047-3-piece-giftota-60th-birthday-gift-set-various-ages-6-99|$6.99",
+      "ts": 1796731468795
+    },
+    {
+      "key": "slickdeals|https://slickdeals.net/f/20496987-amazon-essentials-girls-jogger-sweatpants-various-colors-sizes-7-79|$7.79",
+      "ts": 1796731473943
     }
   ]
 }
