@@ -1,22 +1,6 @@
 {
   "posted": [
     {
-      "key": "slickdeals|https://slickdeals.net/f/20522859-california-pizza-kitchen-two-50-egift-cards-100-value-69-99-costco-com|$10",
-      "ts": 1797122437076
-    },
-    {
-      "key": "slickdeals|https://slickdeals.net/f/20522847-120-count-1-gallon-amazon-basics-food-storage-bags-5-66-0-05-each-w-s-s-free-shipping-w-prime-or-on-35|$5.66",
-      "ts": 1797122442461
-    },
-    {
-      "key": "slickdeals|https://slickdeals.net/f/20522844-sns-ac-25-38-2-2-pack-3-1-oz-crest-3d-white-deep-stain-remover-toothpaste-12-69-each-at-amazon-6-34-each|$5",
-      "ts": 1797122447660
-    },
-    {
-      "key": "slickdeals|https://slickdeals.net/f/20522820-2-pack-kit-kat-filled-candy-canes-5-99-free-shipping-w-prime-or-on-35|$5.99",
-      "ts": 1797122452894
-    },
-    {
       "key": "slickdeals|https://slickdeals.net/f/20524203-nintendo-switch-2-nintendo-switch-sports-resort-bundle-469-99-free-store-pickup-game-stop|$20",
       "ts": 1797153088143
     },
@@ -371,6 +355,22 @@
     {
       "key": "slickdeals|https://slickdeals.net/f/20561493-3-count-real-techniques-miracle-sponge-trio-makeup-sponge-gift-set-8-71-free-shipping-w-prime-or-on-35|$8.71",
       "ts": 1797724625290
+    },
+    {
+      "key": "amazonus|b0fhj7tkzm|$39.99",
+      "ts": 1797749406081
+    },
+    {
+      "key": "amazonus|b0bc27mm5z|$149.99",
+      "ts": 1797749412821
+    },
+    {
+      "key": "amazonus|b0h7yzhz4c|$149.95",
+      "ts": 1797749419116
+    },
+    {
+      "key": "amazonus|b0c2w1klss|$89.95",
+      "ts": 1797749424251
     }
   ]
 }
